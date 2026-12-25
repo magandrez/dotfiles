@@ -1,14 +1,14 @@
 profile home_old {
   output 'Lenovo Group Limited LEN T32p-20 VNA41G9T' mode 3840x2160@60.0Hz position 1920,0 transform normal scale 1.0 adaptive_sync on
-  output 'Lenovo Group Limited 0x403A Unknown' mode 1920x1200@60.001Hz position 0,512 transform normal scale 1.0 adaptive_sync on
+  output 'Lenovo Group Limited 0x403A Unknown' mode 1920x1200@60.001Hz position 5760,512 transform normal scale 1.0 adaptive_sync on
 }
 
 profile home_new {
-  output 'Lenovo Group Limited LEN T32p-20 VNA41G9T' mode 3840x2160@60.0Hz position 1920,0 transform normal scale 1.0 adaptive_sync on
-  output 'Lenovo Group Limited MNE007QB1-1 Unknown' mode 1920x1200@60.001Hz position 0,512 transform normal scale 1.0 adaptive_sync on
+  output 'Lenovo Group Limited LEN T32p-20 VNA41G9T' enable mode 3840x2160@59.997Hz position 0,0 scale 1 transform normal adaptive_sync on
+  output 'Lenovo Group Limited MNE007QB1-1 Unknown' enable mode 1920x1200@60.001Hz position 3840,372 scale 1 transform normal adaptive_sync on
 }
 
 profile office {
-  output 'Lenovo Group Limited MNE007QB1-1 Unknown' mode 1920x1200@60.001Hz position 1111,2160 transform normal scale 1.0 adaptive_sync off
-  output 'Dell Inc. DELL P3223QE 70C4BP3' mode 3840x2160@59.997Hz position 0,0 transform normal scale 1.0 adaptive_sync off
+  output 'Lenovo Group Limited MNE007QB1-1 Unknown' enable mode 1920x1080@60.001Hz position 2053,1609 scale 1 transform normal adaptive_sync off
+  output 'Dell Inc. DELL P3223QE 70C4BP3' enable mode 3840x2160@59.997Hz position 1015,-551 scale 1 transform normal adaptive_sync off
 }
